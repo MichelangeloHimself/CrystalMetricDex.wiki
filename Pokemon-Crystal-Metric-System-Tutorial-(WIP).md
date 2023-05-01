@@ -39,7 +39,10 @@ And [gfx/pokedex/pokedex_sgb.png](https://github.com/pret/pokecrystal/blob/maste
 
 ## 3. Updating the Pokedex Entries
 
-I don't have a python script or anything to change it automatically, so to save you going through each and every dex entry and doing it manually you can download the dex entries here: [PKMN Crystal Metric Files](https://github.com/MichelangeloHimself/CrystalMetricDex) and replace all of the files in your **data/pokemon/dex_entries/** with the ones you've downloaded.
+Copy [mDexConvert.py](https://github.com/MichelangeloHimself/CrystalMetricDex) into your main Pokemon Crystal directory (eg C:\pokecrystal\)
+and run mDexConvert.py which will change all of the dex entries in **/data/pokemon/dex_entries** with metric values by referencing the entries found in [PKMN Crystal Metric Files](https://github.com/MichelangeloHimself/CrystalMetricDex).
+ 
+Alternatively you can manually update the dex entries these ones here: [PKMN Crystal Metric Files](https://github.com/MichelangeloHimself/CrystalMetricDex) and replace all of the files in your **data/pokemon/dex_entries/** with the ones you've downloaded.
 
 Here's totodile.asm as example to see what's changed:
 
@@ -71,5 +74,3 @@ With all this you should be able to build a rom and have a functional Metric Sys
 - Better Pokedex GFX?
 
 - To "save time" I used the Height & Weight values from Serebii Pokemon GSC Dex Entries which appear to be pretty uniform/rounded off numbers, I think maybe converting the actual values would've given each Pokemon more unique data? (instead of nearly all small pokemon being 30/40cm or 60cm tall for example)
-
-- Maybe someone knows a better way of updating all of the files/values in **data/pokemon/dex_entries**, sharing my own was the best thing I could think of.
